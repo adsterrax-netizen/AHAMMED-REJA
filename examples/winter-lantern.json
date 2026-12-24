@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "title": "Restore a terracotta flowerpot as a winter lantern",
+  "idea": "Restore a terracotta flowerpot as a winter lantern",
+  "genre": "makeover",
+  "duration": 15,
+  "ratio": "9:16",
+  "look": "Photorealistic, natural lighting, cinematic framing",
+  "subject": "Maintain a consistent subject and appearance across all scenes.",
+  "setting": "Use the same recognizable location throughout.",
+  "audio": "Natural ambience only; no background music.",
+  "audience": "USA",
+  "keywords": "winter decor, DIY, lantern",
+  "negative": "inconsistent identity, changing clothes, distorted hands, jumpy continuity, logos, watermarks",
+  "scenes": [
+    {
+      "seconds": 3,
+      "action": "Reveal the neglected item clearly.",
+      "camera": "Immediate close-up or strong establishing shot",
+      "dialogue": ""
+    },
+    {
+      "seconds": 3,
+      "action": "Clean debris from the surface.",
+      "camera": "Clearly framed, motivated cut or tracking shot",
+      "dialogue": ""
+    },
+    {
+      "seconds": 3,
+      "action": "Measure the core materials.",
+      "camera": "Clearly framed, motivated cut or tracking shot",
+      "dialogue": ""
+    },
+    {
+      "seconds": 2,
+      "action": "Apply the finish with realistic continuity.",
+      "camera": "Clearly framed, motivated cut or tracking shot",
+      "dialogue": ""
+    },
+    {
+      "seconds": 2,
+      "action": "Add the functional finishing details.",
+      "camera": "Clearly framed, motivated cut or tracking shot",
+      "dialogue": ""
+    },
+    {
+      "seconds": 2,
+      "action": "Reveal the transformed object in the same location.",
+      "camera": "Hold a stable reveal shot",
+      "dialogue": ""
+    }
+  ]
+}

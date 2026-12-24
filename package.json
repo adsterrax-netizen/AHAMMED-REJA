@@ -1,0 +1,13 @@
+{
+  "name": "open-reel-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-first short video planning and synchronized storyboard tool",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
